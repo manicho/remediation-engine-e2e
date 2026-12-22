@@ -1,0 +1,16 @@
+# .github/workflows/remediation-engine.yml
+name: Remediation Engine
+on:
+  pull_request:
+    types: [opened, synchronize, reopened, ready_for_review, closed]
+permissions:
+  contents: write
+  pull-requests: write
+concurrency:
+  group: remediation-engine-${{ github.event.pull_request.number }}-${{ github.event.action == 'closed' && 'cleanup' || 'run' }}
+  cancel-in-progress: true
+jobs:
+  remediation-engine:
+    uses: manicho/remediation-engine/.github/workflows/remediation.yml@57258cb559a4e31878260bdb9c7267865b5b6c2b
+    secrets:
+      anthropic-api-key: ${{ secrets.ANTHROPIC_API_KEY }}
