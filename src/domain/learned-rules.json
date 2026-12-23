@@ -1,0 +1,10 @@
+{
+  "rules": [
+    {
+      "id": "L1",
+      "action": "decline",
+      "text": "An interpolated value is the result of a helper whose name or import shows that it returns SQL text (an expression, a fragment, or an already quoted or escaped literal) rather than plain data, even if it stands where a value is expected.",
+      "caseId": "l-1-helper-call-pg"
+    }
+  ]
+}
