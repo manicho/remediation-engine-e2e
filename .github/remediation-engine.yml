@@ -1,0 +1,6 @@
+version: 1
+agent:
+  routing:
+    enabled: true
+    model: claude-sonnet-5-6
+    classes: [literal]
