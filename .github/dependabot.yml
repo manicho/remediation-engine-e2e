@@ -1,0 +1,13 @@
+version: 2
+updates:
+  - package-ecosystem: npm
+    directory: /
+    target-branch: e2e/s28-target-my3tn2jl
+    schedule:
+      interval: daily
+    open-pull-requests-limit: 1
+    allow:
+      - dependency-name: ansi-regex
+    ignore:
+      - dependency-name: ansi-regex
+        update-types: ['version-update:semver-major']
