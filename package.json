@@ -7,7 +7,7 @@
     "ansi-html": "0.0.8",
     "ansi-regex": "5.0.1",
     "async": "2.6.4",
-    "braces": "3.0.2",
+    "braces": "3.0.3",
     "color-string": "1.5.4",
     "glob-parent": "5.1.1",
     "hosted-git-info": "2.8.8",
