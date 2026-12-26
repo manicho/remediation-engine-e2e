@@ -16,7 +16,7 @@
     "kind-of": "6.0.3",
     "loader-utils": "2.0.4",
     "merge-deep": "3.0.3",
-    "micromatch": "4.0.5",
+    "micromatch": "4.0.8",
     "minimist": "1.2.5",
     "node-fetch": "2.6.6",
     "normalize-url": "4.5.0",
