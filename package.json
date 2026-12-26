@@ -4,7 +4,7 @@
   "private": true,
   "description": "Acceptance fixture for Remediation Engine. Generated from test/e2e/ of the engine repository.",
   "dependencies": {
-    "ansi-html": "0.0.7",
+    "ansi-html": "0.0.8",
     "ansi-regex": "5.0.0",
     "async": "2.6.3",
     "braces": "3.0.2",
