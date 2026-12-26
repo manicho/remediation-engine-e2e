@@ -2,5 +2,9 @@
   "name": "remediation-engine-e2e",
   "version": "1.0.0",
   "private": true,
-  "description": "Acceptance fixture for Remediation Engine. Generated from test/e2e/ of the engine repository."
+  "description": "Acceptance fixture for Remediation Engine. Generated from test/e2e/ of the engine repository.",
+  "dependencies": {
+    "vue": "~3.5.39",
+    "vue-i18n": "~11.4.16"
+  }
 }
