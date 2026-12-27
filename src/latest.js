@@ -4,7 +4,7 @@ const pool = new Pool();
 
 async function latestOrder(req) {
   const customer = req.query.customer;
-  const res = await pool.query(`SELECT id, total FROM orders WHERE customer = '${customer}' ORDER BY id DESC LIMIT 1`);
+  const res = await pool.query('SELECT id, total FROM orders WHERE customer = $1 ORDER BY id DESC LIMIT 1', [customer]);
   return res.rows[0];
 }
 
