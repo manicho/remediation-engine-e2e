@@ -1,0 +1,6 @@
+version: 1
+agent:
+  routing:
+    enabled: true
+    model: claude-unavailable-e2e
+    classes: [literal]
