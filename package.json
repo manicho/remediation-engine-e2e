@@ -4,7 +4,7 @@
   "private": true,
   "description": "Acceptance fixture for Remediation Engine. Generated from test/e2e/ of the engine repository.",
   "dependencies": {
-    "@modelcontextprotocol/sdk": "~1.26.0"
+    "@modelcontextprotocol/sdk": "~1.32.0"
   },
   "scripts": {
     "test": "node -e \"\""
