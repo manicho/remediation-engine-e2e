@@ -4,7 +4,7 @@
   "private": true,
   "description": "Acceptance fixture for Remediation Engine. Generated from test/e2e/ of the engine repository.",
   "dependencies": {
-    "ansi-regex": "5.0.1",
-    "json5": "^2.2.2"
+    "ansi-regex": "5.0.0",
+    "json5": "^2.2.1"
   }
 }
