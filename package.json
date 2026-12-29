@@ -5,7 +5,7 @@
   "description": "Acceptance fixture for Remediation Engine. Generated from test/e2e/ of the engine repository.",
   "dependencies": {
     "ansi-regex": "5.0.1",
-    "json5": "^2.2.1"
+    "json5": "^2.2.2"
   },
   "scripts": {
     "test": "node -e \"const fs=require('fs'),f=require('path').join(require('os').tmpdir(),'e2e-s47');if(require('ansi-regex/package.json').version!=='5.0.0'&&!fs.existsSync(f)){fs.writeFileSync(f,'');process.exit(1)}\""
