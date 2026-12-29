@@ -4,6 +4,7 @@
   "private": true,
   "description": "Acceptance fixture for Remediation Engine. Generated from test/e2e/ of the engine repository.",
   "dependencies": {
-    "glob": "~10.5.0"
+    "glob": "~10.5.0",
+    "minimatch": "~3.1.5"
   }
 }
