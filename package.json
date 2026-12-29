@@ -5,7 +5,7 @@
   "description": "Acceptance fixture for Remediation Engine. Generated from test/e2e/ of the engine repository.",
   "dependencies": {
     "concurrently": "9.2.4",
-    "json5": "2.2.1"
+    "json5": "2.2.2"
   },
   "scripts": {
     "test": "node -e \"process.exit(require('./node_modules/concurrently/package.json').version==='9.2.4'?0:1)\""
