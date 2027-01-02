@@ -5,7 +5,7 @@ const db = mysql.createPool({});
 exports.byTitle = async (title) => {
   const [rows] = await db.execute(`
     SELECT id FROM books
-    WHERE title = '${title}';
-  `);
+    WHERE title = ?;
+  `, [title]);
   return rows;
 };
