@@ -1,0 +1,16 @@
+{
+  "rules": [
+    {
+      "id": "L1",
+      "action": "decline",
+      "text": "An interpolated value is the result of a helper whose name, import path or visible body shows that it returns SQL text (an encoded or quoted literal, an expression or a fragment) rather than plain data; helpers that only compute, look up or normalize data do not count.",
+      "caseId": "l-1-helper-call-pg"
+    },
+    {
+      "id": "L2",
+      "action": "decline",
+      "text": "An interpolated expression calls a function whose name or module shows that it quotes or escapes its input for SQL, even if it stands where a value is expected: its output already carries SQL quoting, so binding it would compare or store the wrong text.",
+      "caseId": "l-2-helper-call-pg"
+    }
+  ]
+}
