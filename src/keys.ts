@@ -6,6 +6,6 @@ export async function revoke(userId: number): Promise<void> {
   const owner = String(userId).trim();
   await db.execute(`
     DELETE FROM api_keys
-    WHERE user_id = ${owner};
-  `);
+    WHERE user_id = ?;
+  `, [owner]);
 }
