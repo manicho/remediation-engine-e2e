@@ -5,9 +5,9 @@ const pool = new Pool();
 async function rename(req, res) {
   await pool.query(`
     UPDATE drivers
-    SET name = '${req.body.name}'
-    WHERE id = ${req.params.id};
-  `);
+    SET name = $1
+    WHERE id = $2;
+  `, [req.body.name, req.params.id]);
   res.sendStatus(204);
 }
 
